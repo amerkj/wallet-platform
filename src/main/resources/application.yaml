@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: wallet-platform
+  threads:
+    virtual:
+      enabled: true
+  jackson:
+    deserialization:
+      # Amounts are whole minor units (fils, cents). Reject 10.99 instead of cutting it to 10.
+      accept-float-as-int: false
+
+server:
+  # There is no login yet, so only accept connections from this machine.
+  address: 127.0.0.1
+
+management:
+  endpoint:
+    health:
+      probes:
+        # /actuator/health/liveness  - should this copy of the app be restarted?
+        # /actuator/health/readiness - should the load balancer send it traffic?
+        enabled: true

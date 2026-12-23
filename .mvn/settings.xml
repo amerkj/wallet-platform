@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Used instead of ~/.m2/settings.xml, so this project only talks to Maven Central. -->
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"/>
